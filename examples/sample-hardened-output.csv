@@ -1,0 +1,13 @@
+id,category,title,status,weight,earned,points_lost,recommendation
+callback_verification,Verification,Callback verification on a known number,in place,14,14.0,0.0,
+out_of_band_confirmation,Verification,Out-of-band confirmation channel,in place,12,12.0,0.0,
+code_word_protocol,Verification,Family / team code word protocol,in place,10,10.0,0.0,
+dual_approval_payments,Payment controls,Dual approval for payments,in place,14,14.0,0.0,
+payment_change_hold_period,Payment controls,Hold period on new payees / bank-detail changes,in place,10,10.0,0.0,
+executive_request_escalation,Payment controls,Executive-request escalation path,in place,8,8.0,0.0,
+staff_voice_clone_training,Awareness,Staff voice-clone fraud training,in place,8,8.0,0.0,
+deepfake_awareness_drills,Awareness,Simulated deepfake drills,in place,6,6.0,0.0,
+caller_id_spoofing_controls,Detection,Caller-ID spoofing awareness / controls,in place,6,6.0,0.0,
+voice_biometric_risk_review,Detection,Voice-biometric reliance reviewed,in place,4,4.0,0.0,
+fraud_incident_playbook,Response,Voice-fraud incident playbook,in place,5,5.0,0.0,
+bank_fraud_escalation_path,Response,Bank fraud escalation contacts ready,in place,3,3.0,0.0,

@@ -1,0 +1,34 @@
+AI Voice Clone Fraud Defense Readiness
+Organization: Critical Example (synthetic)
+Score: 7.0/100 (Critical)
+
+Category scores:
+  Verification: 0.0/36 (0.0%)
+  Payment controls: 0.0/32 (0.0%)
+  Awareness: 4.0/14 (28.6%)
+  Detection: 0.0/10 (0.0%)
+  Response: 3.0/8 (37.5%)
+
+Priority fixes (heaviest gap first):
+  1. [missing] Callback verification on a known number (-14.0 pts)
+     Hang up and call back on a previously known number before acting on any voice-only request.
+  2. [missing] Dual approval for payments (-14.0 pts)
+     Require two approvers for payments above a set threshold, whoever appears to ask.
+  3. [missing] Out-of-band confirmation channel (-12.0 pts)
+     Confirm urgent voice requests through a second channel (app message, email, in person).
+  4. [missing] Family / team code word protocol (-10.0 pts)
+     Agree a rotating code word for genuine emergencies; never share it by voice note or chat.
+  5. [missing] Hold period on new payees / bank-detail changes (-10.0 pts)
+     Delay first payments to new accounts and verify bank-detail changes independently.
+  6. [missing] Executive-request escalation path (-8.0 pts)
+     Give staff a no-blame escalation route when an 'executive' demands secrecy or speed.
+  7. [missing] Caller-ID spoofing awareness / controls (-6.0 pts)
+     Treat displayed numbers as untrusted; use carrier / PBX anti-spoofing features where available.
+  8. [missing] Simulated deepfake drills (-6.0 pts)
+     Run consented tabletop or simulated-call drills and measure verification behaviour.
+  9. [missing] Voice-fraud incident playbook (-5.0 pts)
+     Document first-hour steps: freeze payment, preserve recordings, notify bank and police.
+  10. [partial] Staff voice-clone fraud training (-4.0 pts)
+     Train staff that a familiar voice is no longer proof of identity.
+  11. [missing] Voice-biometric reliance reviewed (-4.0 pts)
+     Do not rely on voice biometrics alone; cloned audio can defeat naive voice checks.

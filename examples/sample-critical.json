@@ -1,0 +1,7 @@
+{
+  "organization": "Critical Example (synthetic)",
+  "controls": {
+    "staff_voice_clone_training": "partial",
+    "bank_fraud_escalation_path": true
+  }
+}

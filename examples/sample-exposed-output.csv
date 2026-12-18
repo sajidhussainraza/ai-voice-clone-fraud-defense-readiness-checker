@@ -1,0 +1,13 @@
+id,category,title,status,weight,earned,points_lost,recommendation
+callback_verification,Verification,Callback verification on a known number,partial,14,7.0,7.0,Hang up and call back on a previously known number before acting on any voice-only request.
+out_of_band_confirmation,Verification,Out-of-band confirmation channel,missing,12,0.0,12.0,"Confirm urgent voice requests through a second channel (app message, email, in person)."
+code_word_protocol,Verification,Family / team code word protocol,missing,10,0.0,10.0,Agree a rotating code word for genuine emergencies; never share it by voice note or chat.
+dual_approval_payments,Payment controls,Dual approval for payments,in place,14,14.0,0.0,
+payment_change_hold_period,Payment controls,Hold period on new payees / bank-detail changes,partial,10,5.0,5.0,Delay first payments to new accounts and verify bank-detail changes independently.
+executive_request_escalation,Payment controls,Executive-request escalation path,missing,8,0.0,8.0,Give staff a no-blame escalation route when an 'executive' demands secrecy or speed.
+staff_voice_clone_training,Awareness,Staff voice-clone fraud training,in place,8,8.0,0.0,
+deepfake_awareness_drills,Awareness,Simulated deepfake drills,missing,6,0.0,6.0,Run consented tabletop or simulated-call drills and measure verification behaviour.
+caller_id_spoofing_controls,Detection,Caller-ID spoofing awareness / controls,partial,6,3.0,3.0,Treat displayed numbers as untrusted; use carrier / PBX anti-spoofing features where available.
+voice_biometric_risk_review,Detection,Voice-biometric reliance reviewed,missing,4,0.0,4.0,Do not rely on voice biometrics alone; cloned audio can defeat naive voice checks.
+fraud_incident_playbook,Response,Voice-fraud incident playbook,partial,5,2.5,2.5,"Document first-hour steps: freeze payment, preserve recordings, notify bank and police."
+bank_fraud_escalation_path,Response,Bank fraud escalation contacts ready,in place,3,3.0,0.0,

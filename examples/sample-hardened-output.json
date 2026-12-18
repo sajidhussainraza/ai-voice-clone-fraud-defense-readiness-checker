@@ -1,0 +1,155 @@
+{
+  "organization": "Hardened Example (synthetic)",
+  "score": 100.0,
+  "grade": "Ready",
+  "categories": {
+    "Verification": {
+      "earned": 36.0,
+      "possible": 36,
+      "percent": 100.0
+    },
+    "Payment controls": {
+      "earned": 32.0,
+      "possible": 32,
+      "percent": 100.0
+    },
+    "Awareness": {
+      "earned": 14.0,
+      "possible": 14,
+      "percent": 100.0
+    },
+    "Detection": {
+      "earned": 10.0,
+      "possible": 10,
+      "percent": 100.0
+    },
+    "Response": {
+      "earned": 8.0,
+      "possible": 8,
+      "percent": 100.0
+    }
+  },
+  "findings": [
+    {
+      "id": "callback_verification",
+      "category": "Verification",
+      "title": "Callback verification on a known number",
+      "status": "in place",
+      "weight": 14,
+      "earned": 14.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "out_of_band_confirmation",
+      "category": "Verification",
+      "title": "Out-of-band confirmation channel",
+      "status": "in place",
+      "weight": 12,
+      "earned": 12.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "code_word_protocol",
+      "category": "Verification",
+      "title": "Family / team code word protocol",
+      "status": "in place",
+      "weight": 10,
+      "earned": 10.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "dual_approval_payments",
+      "category": "Payment controls",
+      "title": "Dual approval for payments",
+      "status": "in place",
+      "weight": 14,
+      "earned": 14.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "payment_change_hold_period",
+      "category": "Payment controls",
+      "title": "Hold period on new payees / bank-detail changes",
+      "status": "in place",
+      "weight": 10,
+      "earned": 10.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "executive_request_escalation",
+      "category": "Payment controls",
+      "title": "Executive-request escalation path",
+      "status": "in place",
+      "weight": 8,
+      "earned": 8.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "staff_voice_clone_training",
+      "category": "Awareness",
+      "title": "Staff voice-clone fraud training",
+      "status": "in place",
+      "weight": 8,
+      "earned": 8.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "deepfake_awareness_drills",
+      "category": "Awareness",
+      "title": "Simulated deepfake drills",
+      "status": "in place",
+      "weight": 6,
+      "earned": 6.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "caller_id_spoofing_controls",
+      "category": "Detection",
+      "title": "Caller-ID spoofing awareness / controls",
+      "status": "in place",
+      "weight": 6,
+      "earned": 6.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "voice_biometric_risk_review",
+      "category": "Detection",
+      "title": "Voice-biometric reliance reviewed",
+      "status": "in place",
+      "weight": 4,
+      "earned": 4.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "fraud_incident_playbook",
+      "category": "Response",
+      "title": "Voice-fraud incident playbook",
+      "status": "in place",
+      "weight": 5,
+      "earned": 5.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "bank_fraud_escalation_path",
+      "category": "Response",
+      "title": "Bank fraud escalation contacts ready",
+      "status": "in place",
+      "weight": 3,
+      "earned": 3.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    }
+  ],
+  "priority_fixes": []
+}

@@ -1,0 +1,17 @@
+{
+  "organization": "Hardened Example (synthetic)",
+  "controls": {
+    "callback_verification": true,
+    "out_of_band_confirmation": true,
+    "code_word_protocol": true,
+    "dual_approval_payments": true,
+    "payment_change_hold_period": true,
+    "executive_request_escalation": true,
+    "staff_voice_clone_training": true,
+    "deepfake_awareness_drills": true,
+    "caller_id_spoofing_controls": true,
+    "voice_biometric_risk_review": true,
+    "fraud_incident_playbook": true,
+    "bank_fraud_escalation_path": true
+  }
+}

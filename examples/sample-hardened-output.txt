@@ -1,0 +1,12 @@
+AI Voice Clone Fraud Defense Readiness
+Organization: Hardened Example (synthetic)
+Score: 100.0/100 (Ready)
+
+Category scores:
+  Verification: 36.0/36 (100.0%)
+  Payment controls: 32.0/32 (100.0%)
+  Awareness: 14.0/14 (100.0%)
+  Detection: 10.0/10 (100.0%)
+  Response: 8.0/8 (100.0%)
+
+No gaps found. Keep drills and code words rotating.

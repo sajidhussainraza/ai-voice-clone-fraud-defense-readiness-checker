@@ -1,0 +1,219 @@
+{
+  "organization": "Exposed Example (synthetic)",
+  "score": 42.5,
+  "grade": "Exposed",
+  "categories": {
+    "Verification": {
+      "earned": 7.0,
+      "possible": 36,
+      "percent": 19.4
+    },
+    "Payment controls": {
+      "earned": 19.0,
+      "possible": 32,
+      "percent": 59.4
+    },
+    "Awareness": {
+      "earned": 8.0,
+      "possible": 14,
+      "percent": 57.1
+    },
+    "Detection": {
+      "earned": 3.0,
+      "possible": 10,
+      "percent": 30.0
+    },
+    "Response": {
+      "earned": 5.5,
+      "possible": 8,
+      "percent": 68.8
+    }
+  },
+  "findings": [
+    {
+      "id": "callback_verification",
+      "category": "Verification",
+      "title": "Callback verification on a known number",
+      "status": "partial",
+      "weight": 14,
+      "earned": 7.0,
+      "points_lost": 7.0,
+      "recommendation": "Hang up and call back on a previously known number before acting on any voice-only request."
+    },
+    {
+      "id": "out_of_band_confirmation",
+      "category": "Verification",
+      "title": "Out-of-band confirmation channel",
+      "status": "missing",
+      "weight": 12,
+      "earned": 0.0,
+      "points_lost": 12.0,
+      "recommendation": "Confirm urgent voice requests through a second channel (app message, email, in person)."
+    },
+    {
+      "id": "code_word_protocol",
+      "category": "Verification",
+      "title": "Family / team code word protocol",
+      "status": "missing",
+      "weight": 10,
+      "earned": 0.0,
+      "points_lost": 10.0,
+      "recommendation": "Agree a rotating code word for genuine emergencies; never share it by voice note or chat."
+    },
+    {
+      "id": "dual_approval_payments",
+      "category": "Payment controls",
+      "title": "Dual approval for payments",
+      "status": "in place",
+      "weight": 14,
+      "earned": 14.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "payment_change_hold_period",
+      "category": "Payment controls",
+      "title": "Hold period on new payees / bank-detail changes",
+      "status": "partial",
+      "weight": 10,
+      "earned": 5.0,
+      "points_lost": 5.0,
+      "recommendation": "Delay first payments to new accounts and verify bank-detail changes independently."
+    },
+    {
+      "id": "executive_request_escalation",
+      "category": "Payment controls",
+      "title": "Executive-request escalation path",
+      "status": "missing",
+      "weight": 8,
+      "earned": 0.0,
+      "points_lost": 8.0,
+      "recommendation": "Give staff a no-blame escalation route when an 'executive' demands secrecy or speed."
+    },
+    {
+      "id": "staff_voice_clone_training",
+      "category": "Awareness",
+      "title": "Staff voice-clone fraud training",
+      "status": "in place",
+      "weight": 8,
+      "earned": 8.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    },
+    {
+      "id": "deepfake_awareness_drills",
+      "category": "Awareness",
+      "title": "Simulated deepfake drills",
+      "status": "missing",
+      "weight": 6,
+      "earned": 0.0,
+      "points_lost": 6.0,
+      "recommendation": "Run consented tabletop or simulated-call drills and measure verification behaviour."
+    },
+    {
+      "id": "caller_id_spoofing_controls",
+      "category": "Detection",
+      "title": "Caller-ID spoofing awareness / controls",
+      "status": "partial",
+      "weight": 6,
+      "earned": 3.0,
+      "points_lost": 3.0,
+      "recommendation": "Treat displayed numbers as untrusted; use carrier / PBX anti-spoofing features where available."
+    },
+    {
+      "id": "voice_biometric_risk_review",
+      "category": "Detection",
+      "title": "Voice-biometric reliance reviewed",
+      "status": "missing",
+      "weight": 4,
+      "earned": 0.0,
+      "points_lost": 4.0,
+      "recommendation": "Do not rely on voice biometrics alone; cloned audio can defeat naive voice checks."
+    },
+    {
+      "id": "fraud_incident_playbook",
+      "category": "Response",
+      "title": "Voice-fraud incident playbook",
+      "status": "partial",
+      "weight": 5,
+      "earned": 2.5,
+      "points_lost": 2.5,
+      "recommendation": "Document first-hour steps: freeze payment, preserve recordings, notify bank and police."
+    },
+    {
+      "id": "bank_fraud_escalation_path",
+      "category": "Response",
+      "title": "Bank fraud escalation contacts ready",
+      "status": "in place",
+      "weight": 3,
+      "earned": 3.0,
+      "points_lost": 0.0,
+      "recommendation": ""
+    }
+  ],
+  "priority_fixes": [
+    {
+      "id": "out_of_band_confirmation",
+      "title": "Out-of-band confirmation channel",
+      "status": "missing",
+      "points_lost": 12.0,
+      "recommendation": "Confirm urgent voice requests through a second channel (app message, email, in person)."
+    },
+    {
+      "id": "code_word_protocol",
+      "title": "Family / team code word protocol",
+      "status": "missing",
+      "points_lost": 10.0,
+      "recommendation": "Agree a rotating code word for genuine emergencies; never share it by voice note or chat."
+    },
+    {
+      "id": "executive_request_escalation",
+      "title": "Executive-request escalation path",
+      "status": "missing",
+      "points_lost": 8.0,
+      "recommendation": "Give staff a no-blame escalation route when an 'executive' demands secrecy or speed."
+    },
+    {
+      "id": "callback_verification",
+      "title": "Callback verification on a known number",
+      "status": "partial",
+      "points_lost": 7.0,
+      "recommendation": "Hang up and call back on a previously known number before acting on any voice-only request."
+    },
+    {
+      "id": "deepfake_awareness_drills",
+      "title": "Simulated deepfake drills",
+      "status": "missing",
+      "points_lost": 6.0,
+      "recommendation": "Run consented tabletop or simulated-call drills and measure verification behaviour."
+    },
+    {
+      "id": "payment_change_hold_period",
+      "title": "Hold period on new payees / bank-detail changes",
+      "status": "partial",
+      "points_lost": 5.0,
+      "recommendation": "Delay first payments to new accounts and verify bank-detail changes independently."
+    },
+    {
+      "id": "voice_biometric_risk_review",
+      "title": "Voice-biometric reliance reviewed",
+      "status": "missing",
+      "points_lost": 4.0,
+      "recommendation": "Do not rely on voice biometrics alone; cloned audio can defeat naive voice checks."
+    },
+    {
+      "id": "caller_id_spoofing_controls",
+      "title": "Caller-ID spoofing awareness / controls",
+      "status": "partial",
+      "points_lost": 3.0,
+      "recommendation": "Treat displayed numbers as untrusted; use carrier / PBX anti-spoofing features where available."
+    },
+    {
+      "id": "fraud_incident_playbook",
+      "title": "Voice-fraud incident playbook",
+      "status": "partial",
+      "points_lost": 2.5,
+      "recommendation": "Document first-hour steps: freeze payment, preserve recordings, notify bank and police."
+    }
+  ]
+}
